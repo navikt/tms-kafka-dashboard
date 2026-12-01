@@ -23,7 +23,7 @@ repositories {
 }
 
 dependencies {
-    implementation(libs.ulId.creater)
+    implementation(libs.f4b6a3.ulidCreator)
 
     implementation(managed.bundles.flyway)
     implementation(managed.jackson.datatypeJsr310)
