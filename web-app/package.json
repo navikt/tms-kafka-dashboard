@@ -1,6 +1,7 @@
 {
   "name": "kafka-dashboard",
   "version": "0.1.0",
+  "packageManager": "pnpm@10.34.7",
   "private": true,
   "scripts": {
     "start": "vite",
